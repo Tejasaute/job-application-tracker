@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AlertCircle } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+import BrandLogo from "../components/BrandLogo";
 import { Reveal } from "../components/MotionPrimitives";
 
 export default function Register() {
@@ -51,8 +52,8 @@ export default function Register() {
     <div className="min-h-screen bg-bg text-zinc-100 flex flex-col justify-center px-6 py-12">
       <Reveal className="w-full max-w-md mx-auto">
         <div className="mb-6">
-          <Link to="/" className="font-mono text-xs uppercase tracking-widest text-zinc-400 hover:text-zinc-200">
-            JAT // PIPELINE
+          <Link to="/" className="inline-block hover:opacity-90 transition-opacity">
+            <BrandLogo showTagline />
           </Link>
         </div>
 

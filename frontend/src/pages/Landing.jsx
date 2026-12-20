@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, BarChart3, CheckCircle2, Search } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+import BrandLogo from "../components/BrandLogo";
 import { HairlineRule, Reveal } from "../components/MotionPrimitives";
 
 const MOCK_ROWS = [
@@ -48,8 +49,8 @@ export default function Landing() {
     <div className="min-h-screen bg-bg text-zinc-100 flex flex-col">
       <header className="border-b border-border">
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link to="/" className="font-mono text-xs tracking-widest uppercase text-zinc-200">
-            JAT // PIPELINE
+          <Link to="/" className="hover:opacity-90 transition-opacity">
+            <BrandLogo showTagline />
           </Link>
           <nav className="flex items-center gap-4 text-sm">
             {user ? (
